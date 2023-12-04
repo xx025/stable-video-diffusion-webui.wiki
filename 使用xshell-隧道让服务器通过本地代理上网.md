@@ -1,3 +1,10 @@
+
+
+
+Xshell 免费版本:https://www.xshell.com/zh/free-for-home-school/
+
+请自行了解xshell 登录服务器相关,这里不再多叙
+
 ## 1. 第一步
 复制下面的内容，到一个文本文件，保存名`porxy.fwr`
 
